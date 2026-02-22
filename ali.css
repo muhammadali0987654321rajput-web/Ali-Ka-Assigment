@@ -1,0 +1,98 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /* font-family: "Montserrat", sans-serif; */
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 14vh;
+    padding: 0px 20px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.navigation{
+    display: flex;
+    gap: 40px;
+}
+
+.butt1{
+    border: 1px solid black;
+    padding: 22px 41px;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 1.2rem;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+    font-size: 1.3rem;
+}
+
+/* herosection */
+
+.main{
+    display: flex;  
+    height: 78vh;
+    margin: auto;
+    max-width: 1350px;
+    padding: 0px 20px;
+}
+
+.leftside{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+
+.rightside{
+    width: 50%;
+    height: 100%;
+    /* background-color: rgb(29, 239, 10); */
+}
+
+.pic{
+    padding: 22px ;
+}
+
+.heading1{
+    font-size: 4.2rem;
+    line-height: 4.3rem;
+    font-weight: 500;
+}
+
+.para1{
+    font-size: 1.2rem;
+    line-height: 1.6rem;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+
+
+.butt2{
+    border: 1px solid black;
+    padding: 22px 30px;
+    border-radius: 14px;
+    background: #fff;
+    font-size: 1.2rem;
+    color: white;
+    width: fit-content;
+    background-color: #000;
+}
+
+.markue{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+}
